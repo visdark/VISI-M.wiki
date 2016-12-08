@@ -15,8 +15,11 @@
 
 * 查看所有标签：git tag
 * 添加本地标签：
+
 git tag v0.1.2-light 轻标签
+
 git tag -a v0.1.2 -m “0.1.2版本”  备注标签
+
 * 发布远程标签：git push origin 标签名
 * 删除本地标签：git tag -d 标签名
 * 删除远程标签：git push origin :refs/tags/标签名
