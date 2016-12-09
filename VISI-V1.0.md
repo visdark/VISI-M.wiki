@@ -13,7 +13,7 @@
 * 转到本地分支：git checkout 分支名
 * 合并本地分支：git merge 合并分支
 * 发布远程分支：git push origin 分支名:分知名
-* 删除本地分支：git branch -d 分支名
+* 删除本地分支：git branch -d 分支名( 没有合并前用大写的 D)
 * 发布远程分支：git push
 
 
