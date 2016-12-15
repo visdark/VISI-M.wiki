@@ -15,6 +15,8 @@
 * 发布和关联远程分支：git push origin 分支名:分支名  /如：git push origin ver1.0:ver1.0
 * 删除本地分支：git branch -d 分支名( 没有合并前用大写的 D)
 * 发布远程分支：git push
+* 合并本地分支（不删除记录）：git merge --no-ff -m "说明文字" dev
+* 提交修改 git commit -m "说明"
 
 
 ### 有关于标签TAG设置
